@@ -1,0 +1,18 @@
+{
+    "lang_name": "English",
+    "drop_title": "Drop Images Here",
+    "drop_folder": "When dropping a folder",
+    "drop_folder_desc": "Creates *_webp and *_avif folders for output",
+    "supported_formats": "Supported formats",
+    "supported_ext": "jpg / jpeg / png",
+    "no_format": "No output format selected",
+    "batch_title": "Batch Convert",
+    "always_on_top": "Always on Top",
+    "same_dir_warning": "Selected multiple files will be exported into the same folder as the originals. Continue?",
+    "overwrite_warning": "Existing output files and *_webp / *_avif folders will be overwritten. Continue?",
+    "convert": "Convert",
+    "cancel": "Cancel",
+    "status_ready": "Ready",
+    "status_encoding": "Encoding {done} / {total}",
+    "status_done": "Done"
+}

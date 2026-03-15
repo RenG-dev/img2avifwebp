@@ -1,0 +1,16 @@
+[package]
+name = "img2avifwebp"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+eframe = "0.33.3"
+rayon = "1.11.0"
+serde_json = "1.0.149"
+walkdir = "2.5.0"
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+strip = true

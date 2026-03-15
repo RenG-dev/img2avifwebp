@@ -1,0 +1,18 @@
+{
+    "lang_name": "日本語",
+    "drop_title": "ここに画像をドロップ",
+    "drop_folder": "フォルダをドロップした場合",
+    "drop_folder_desc": "*_webp と *_avif フォルダを作成して出力します",
+    "supported_formats": "対応形式",
+    "supported_ext": "jpg / jpeg / png",
+    "no_format": "出力フォーマットが選択されていません",
+    "batch_title": "一括変換",
+    "always_on_top": "常に最前面表示",
+    "same_dir_warning": "複数選択されたファイルは同じフォルダにそのまま出力されます。よろしいですか？",
+    "overwrite_warning": "既に存在する出力ファイルおよび *_webp / *_avif フォルダは上書きされます。よろしいですか？",
+    "convert": "変換",
+    "cancel": "キャンセル",
+    "status_ready": "待機中",
+    "status_encoding": "エンコード中 {done} / {total}",
+    "status_done": "完了"
+}
